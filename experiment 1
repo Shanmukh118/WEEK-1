@@ -1,0 +1,6 @@
+#include <stdio.h>
+int main() {
+  	printf("25331A05E5\n");
+  	printf("Hello, World!\n");
+  	return 0;
+}
